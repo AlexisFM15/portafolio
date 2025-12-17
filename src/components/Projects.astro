@@ -1,0 +1,64 @@
+---
+import ProjectsBox from './ProjectsBox.astro'
+---
+
+<span id="Project" class="text-5xl mx-56"> Proyectos </span>
+<li class="flex gap-5 justify-center">
+  <ul> <button>Frontend</button></ul>
+  <ul><button>Backend</button></ul>
+</li>
+<section>
+  <ProjectsBox>
+    <span slot="description">
+      content Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nam
+      vehicula nisi elit. Fusce pharetra velit ut est ornare accumsan. Aliquam
+      sed nibh ut orci rutrum gravida id non ante. Duis fringilla, dui et porta
+      venenatis, turpis purus auctor metus, at ullamcorper nunc massa vitae dui.
+      Nam volutpat semper dignissim. Vivamus in condimentum elit, non laoreet
+      felis. Phasellus nec placerat risus.
+    </span>
+
+    <img
+      slot="photo"
+      src="749shots_so.png"
+      alt="fotoproyecto"
+      class="object-cover h-full rounded-2xl pointer-events-none transition-transform duration-300 ease-in-out group-hover:opacity-20 group-hover:scale-105"
+    />
+  </ProjectsBox>
+
+  <ProjectsBox>
+    <span slot="description">
+      content Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nam
+      vehicula nisi elit. Fusce pharetra velit ut est ornare accumsan. Aliquam
+      sed nibh ut orci rutrum gravida id non ante. Duis fringilla, dui et porta
+      venenatis, turpis purus auctor metus, at ullamcorper nunc massa vitae dui.
+      Nam volutpat semper dignissim. Vivamus in condimentum elit, non laoreet
+      felis. Phasellus nec placerat risus.
+    </span>
+
+    <img
+      slot="photo"
+      src="749shots_so.png"
+      alt="fotoproyecto"
+      class="object-cover h-full rounded-2xl pointer-events-none transition-transform duration-300 ease-in-out group-hover:opacity-20 group-hover:scale-105"
+    />
+  </ProjectsBox>
+
+  <ProjectsBox>
+    <span slot="description">
+      content Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nam
+      vehicula nisi elit. Fusce pharetra velit ut est ornare accumsan. Aliquam
+      sed nibh ut orci rutrum gravida id non ante. Duis fringilla, dui et porta
+      venenatis, turpis purus auctor metus, at ullamcorper nunc massa vitae dui.
+      Nam volutpat semper dignissim. Vivamus in condimentum elit, non laoreet
+      felis. Phasellus nec placerat risus.
+    </span>
+
+    <img
+      slot="photo"
+      src="749shots_so.png"
+      alt="fotoproyecto"
+      class="object-cover h-full rounded-2xl pointer-events-none transition-transform duration-300 ease-in-out group-hover:opacity-20 group-hover:scale-105"
+    />
+  </ProjectsBox>
+</section>

@@ -1,0 +1,32 @@
+<articule
+  class="grid grid-cols-5 shadow-2xl shadow-black mt-10 mx-56 xl:56 h-80 rounded-xl transition-transform duration-300 ease-in-out hover:scale-101"
+>
+  <section class="flex flex-col col-span-3 py-3 px-4">
+    <span class="text-[#f9b17a] text-2xl"> Title </span>
+    <span class="text-1xl py-5 h-full">
+      <slot name="description" />
+    </span>
+    <div class="flex align-center pb-2 gap-2">
+      <span
+        class="w-15 bg-[#416aa2] rounded-xl flex justify-center align-center"
+      >
+        CSS
+      </span>
+      <span
+        class="w-30 bg-[#416aa2] rounded-xl flex justify-center align-center"
+      >
+        Tailwind CSS
+      </span>
+    </div>
+  </section>
+
+  <section class="group relative col-span-2 rounded-xl overflow-hidden">
+    <slot name="photo" />
+    <button
+      class="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 opacity-0 group-hover:opacity-100 transition-colors duration-300
+       bg-white text-[#416aa2] px-3 py-1 rounded hover:bg-[#416aa2] hover:text-white hover:cursor-pointer"
+    >
+      Preview
+    </button>
+  </section>
+</articule>

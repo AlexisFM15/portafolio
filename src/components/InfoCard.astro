@@ -1,0 +1,51 @@
+---
+import Github from '../icons/Github.astro'
+import Linkedin from '../icons/Linkedin.astro'
+import SocialPills from './SocialPills.astro'
+import Mail from '../icons/Mail.astro'
+---
+
+<main>
+  <section
+    id="Home"
+    class="grid py-10 w-full gap-3 text-base sm:text-lg md:text-xl
+  xl:grid-cols-5 lg:text-2xl xl:text-3xl"
+  >
+    <div
+      class="flex-row bg-[#416aa2] opacity-80 shadow-2xl shadow-black rounded-3xl
+      transition-transform duration-300 ease-in-out h-64 hover:scale-102 md:h-96 px-4 py-4 xl:col-span-3"
+    >
+      <h2 class="font-bold text-wrap">
+        Hi I am maximoo and I am a software ingineer
+      </h2>
+      <h2 class="text-[#f9b17a] text-wrap">
+        I love develop apps. Is my passion
+      </h2>
+      <nav class="flex gap-2 mt-auto">
+        <SocialPills
+          href="https://www.linkedin.com/in/maximo-alexis-1176a8258/"
+        >
+          <Linkedin class="size-4" />
+          <h1 class="text-[16px] font-semibold"> Linkedin</h1>
+        </SocialPills>
+        <SocialPills href="https://github.com/AlexisFM15">
+          <Github class="size-4 font-semibold" />
+          <h1 class="text-[16px] font-semibold">Github</h1>
+        </SocialPills>
+        <SocialPills href="mailto:maximoalexisflorianmatos@gmail.com">
+          <Mail class="size-4 font-semibold" />
+          <h1 class="text-[16px] font-semibold">Mail</h1>
+        </SocialPills>
+      </nav>
+    </div>
+    <div
+      class="opacity-95 rounded-3xl xl:col-span-2 transition-transform duration-300 ease-in-out hover:scale-102 h-full w-full object-contain xl:h-full shadow-2xl shadow-black"
+    >
+      <img
+        class="rounded-3xl h-96 w-full"
+        src="https://lh3.googleusercontent.com/a/ACg8ocJutRxiLpWo3J38KB0ScCT1WLQXkb6-vyPsAqrQfe2edRZyriQ=s216-c-no"
+        alt="foto"
+      />
+    </div>
+  </section>
+</main>
