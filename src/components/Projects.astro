@@ -2,12 +2,12 @@
 import ProjectsBox from './ProjectsBox.astro'
 ---
 
-<span id="Project" class="text-5xl mx-56"> Proyectos </span>
-<li class="flex gap-5 justify-center">
-  <ul> <button>Frontend</button></ul>
-  <ul><button>Backend</button></ul>
-</li>
-<section>
+<section class="max-w-6xl">
+  <span id="Project" class="text-5xl w-full"> Proyectos </span>
+  <li class="flex gap-5 justify-center">
+    <ul> <button>Frontend</button></ul>
+    <ul><button>Backend</button></ul>
+  </li>
   <ProjectsBox>
     <span slot="description">
       content Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nam
@@ -22,7 +22,7 @@ import ProjectsBox from './ProjectsBox.astro'
       slot="photo"
       src="749shots_so.png"
       alt="fotoproyecto"
-      class="object-cover h-full rounded-2xl pointer-events-none transition-transform duration-300 ease-in-out group-hover:opacity-20 group-hover:scale-105"
+      class="object-cover w-full h-full rounded-2xl pointer-events-none transition-transform duration-300 ease-in-out group-hover:opacity-20 group-hover:scale-105"
     />
   </ProjectsBox>
 
@@ -40,7 +40,7 @@ import ProjectsBox from './ProjectsBox.astro'
       slot="photo"
       src="749shots_so.png"
       alt="fotoproyecto"
-      class="object-cover h-full rounded-2xl pointer-events-none transition-transform duration-300 ease-in-out group-hover:opacity-20 group-hover:scale-105"
+      class="object-cover w-full h-full rounded-2xl pointer-events-none transition-transform duration-300 ease-in-out group-hover:opacity-20 group-hover:scale-105"
     />
   </ProjectsBox>
 
@@ -58,7 +58,7 @@ import ProjectsBox from './ProjectsBox.astro'
       slot="photo"
       src="749shots_so.png"
       alt="fotoproyecto"
-      class="object-cover h-full rounded-2xl pointer-events-none transition-transform duration-300 ease-in-out group-hover:opacity-20 group-hover:scale-105"
+      class="object-cover w-full h-full rounded-2xl pointer-events-none transition-transform duration-300 ease-in-out group-hover:opacity-20 group-hover:scale-105"
     />
   </ProjectsBox>
 </section>
